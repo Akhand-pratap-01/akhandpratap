@@ -71,6 +71,7 @@ body {
   height: auto;
   overflow: visible;
 }
+
 .accordion-item{
     height: auto;
     display: grid;
@@ -298,3 +299,4 @@ footer{
         margin: 12px;
     }
 } 
+
