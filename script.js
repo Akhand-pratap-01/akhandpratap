@@ -1,6 +1,14 @@
 const accordionHeaders = document.querySelectorAll(".acc-head");
 const accordionContents = document.querySelectorAll(".accordion-content");
 
+function opensidebar() {
+    document.getElementById("sidebar").classList.add("open");
+}
+
+function closesidebar() {
+    document.getElementById("sidebar").classList.remove("open");
+}
+
 accordionHeaders.forEach((header) => {
     header.addEventListener("click", () => {
         const accordionItem = header.parentElement;
