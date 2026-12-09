@@ -144,7 +144,7 @@ body {
   grid-template-columns: 1fr;
   margin: 10px 220px;
   justify-content: space-evenly;
-  border: 2px solid var(--accordion-item-border);
+  border: 2px solid transparent;
   background-color: var(--accordion-item-bg-color);
   border-radius: 4px;
   cursor: pointer;
