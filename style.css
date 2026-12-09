@@ -3,9 +3,58 @@
   padding: 0;
   box-sizing: border-box;
 }
+:root {
+  --navbodycolor: rgb(28, 6, 48);
+  --navbar: rgba(31, 8, 53, 0.7);
+  --nav-left-ul-a: rgb(189, 70, 204);
+  --nav-left-ul-a-hover: rgb(84, 2, 95);
+  --content: rgb(28, 6, 48);
+  --purple: rgb(239, 14, 239);
+  --element: rgb(239, 14, 239);
+  --accordion-item-border: gba(255, 255, 245, 0.3);
+  --accordion-item-bg-color: rgba(255, 255, 245, 0.1);
+  --white: white;
+  --accordion-item-hover: rgba(255, 255, 245, 1);
+  --accordion-content: rgba(255, 255, 255, 0.6);
+  --main-hr: rgb(167, 167, 218);
+  --footer: rgb(21, 1, 40);
+  --ft: aliceblue;
+  --sidebar-border: rgba(255, 255, 245, 0.6);
+  --sidebar-bg: rgba(255, 255, 255, 0.266);
+  --menu-btn: rgb(167, 167, 218);
+  --menu-btn-hover: rgba(255, 255, 245, 0.8);
+  --sidebar-a-hover-border: rgba(255, 255, 245, 0.8);
+  --sidebar-a-hover-bg: rgba(255, 255, 225, 0.2);
+  --black: white;
+}
+.lightmode {
+  --navbodycolor: rgb(240, 232, 250);
+  --navbar: rgba(255, 255, 255, 0.85);
+  --nav-left-ul-a: rgb(106, 45, 150);
+  --nav-left-ul-a-hover: rgb(75, 20, 115);
+  --content: rgb(250, 247, 255);
+  --purple: rgb(145, 45, 190);
+  --element: rgb(145, 45, 190);
+  --accordion-item-border: rgba(65, 35, 90, 0.25);
+  --accordion-item-bg-color: rgba(120, 75, 160, 0.08);
+  --white: rgb(30, 20, 40);
+  --accordion-item-hover: rgba(120, 75, 160, 0.15);
+  --accordion-content: rgba(40, 25, 55, 0.8);
+  --main-hr: rgb(180, 155, 210);
+  --footer: rgb(230, 220, 242);
+  --ft: rgb(40, 25, 55);
+  --sidebar-border: rgba(65, 35, 90, 0.3);
+  --sidebar-bg: rgba(245, 238, 255, 0.95);
+  --menu-btn: rgb(106, 45, 150);
+  --menu-btn-hover: rgba(145, 45, 190, 0.15);
+  --sidebar-a-hover-border: rgba(145, 45, 190, 0.4);
+  --sidebar-a-hover-bg: rgba(145, 45, 190, 0.12);
+  --black: rgb(8, 6, 6);
+}
+
 body {
   font-family: Sofia, sans-serif;
-  background-color: rgb(28, 6, 48);
+  background-color: var(--navbodycolor);
 }
 .name {
   font-size: 2rem;
@@ -13,6 +62,7 @@ body {
   grid-column: 2;
   text-align: center;
   white-space: nowrap;
+  color: var(--black);
   font-family: "Times New Roman", Times, serif;
 }
 .menu-btn {
@@ -25,7 +75,7 @@ body {
 }
 
 .navbar {
-  background-color: rgba(31, 8, 53, 0.7);
+  background-color: var(--navbar);
   color: white;
   height: 70px;
   display: grid;
@@ -52,35 +102,36 @@ body {
 .nav-left ul a {
   font-family: "Times New Roman", Times, serif;
   font-size: 1.05rem;
-  color: rgb(189, 70, 204);
+  color: var(--nav-left-ul-a);
 
   text-decoration: none;
   transition: color 0.3s ease;
 }
 .nav-left ul a:hover {
-  color: rgb(84, 2, 95);
+  color: var(--nav-left-ul-a-hover);
 }
 .content {
   height: 600px;
   width: 100%;
   display: flex;
   justify-content: space-evenly;
-  background-color: rgb(28, 6, 48);
+  background-color: var(--content);
   align-items: center;
 }
 .left-content img {
   padding-left: 300px;
   height: 500px;
 }
+
 .purple {
-  color: rgb(239, 14, 239);
+  color: var(--purple);
 }
 .right-content {
-  color: white;
+  color: var(--white);
   font-size: 3rem;
 }
 #element {
-  color: rgb(239, 14, 239);
+  color: var(--element);
 }
 .accordion {
   height: auto;
@@ -93,14 +144,14 @@ body {
   grid-template-columns: 1fr;
   margin: 10px 220px;
   justify-content: space-evenly;
-  border: 2px solid rgba(255, 255, 245, 0.3);
-  background-color: rgba(255, 255, 245, 0.1);
+  border: 2px solid var(--accordion-item-border);
+  background-color: var(--accordion-item-bg-color);
   border-radius: 4px;
   cursor: pointer;
-  color: white;
+  color: var(--white);
 }
 .accordion-item:hover {
-  border: 2px solid rgba(255, 255, 245, 1);
+  border: 2px solid var(--accordion-item-hover);
 }
 
 .accordion-content {
@@ -111,7 +162,7 @@ body {
   display: block;
   overflow: hidden;
   background-color: transparent;
-  color: rgba(255, 255, 255, 0.6);
+  color: var(--accordion-content);
   font-family: "Times New Roman", "Times", serif;
   border-bottom-left-radius: 5px;
   border-bottom-right-radius: 5px;
@@ -119,7 +170,7 @@ body {
 }
 .accordion-content a {
   text-decoration: none;
-  color: white;
+  color: var(--white);
   padding: 0 10px;
 }
 .accordion-content .hide {
@@ -134,22 +185,23 @@ body {
 .accordion-content.active {
   padding: 10px;
 }
+
 main hr {
   border: 0;
-  background-color: rgb(167, 167, 218);
+  background-color: var(--main-hr);
   height: 2px;
   margin: 0 120px;
 }
 footer {
   height: 600px;
   width: 100%;
-  background-color: rgb(21, 1, 40);
+  background-color: var(--footer);
   display: flex;
   justify-content: center;
   align-items: center;
 }
 .ft {
-  color: aliceblue;
+  color: var(--ft);
   align-items: center;
 }
 /* sidebar */
@@ -163,9 +215,9 @@ footer {
   position: fixed;
   display: flex;
   flex-direction: column;
-  border: 2px solid rgba(255, 255, 245, 0.6);
+  border: 2px solid var(--sidebar-border);
   border-radius: 5px;
-  background: rgba(255, 255, 255, 0.266);
+  background: var(--sidebar-bg);
   transition: 0.3s;
   box-sizing: border-box;
 }
@@ -179,10 +231,10 @@ footer {
   cursor: pointer;
   border-radius: 5px;
   border: 2px solid transparent;
-  background: rgb(167, 167, 218);
+  background: var(--menu-btn);
 }
 .menu-btn:hover {
-  border: 2px solid rgba(255, 255, 245, 0.8);
+  border: 2px solid var(--menu-btn-hover);
 }
 .btn-x {
   margin: 30px 30px;
@@ -191,10 +243,10 @@ footer {
   cursor: pointer;
   border-radius: 5px;
   border: 2px solid transparent;
-  background: rgb(167, 167, 218);
+  background: var(--menu-btn);
 }
 .btn-x:hover {
-  border: 2px solid rgba(255, 255, 245, 0.8);
+  border: 2px solid var(--menu-btn-hover);
 }
 .navbar h2 {
   margin-left: 40%;
@@ -202,18 +254,19 @@ footer {
 .sidebar a {
   border: 2px solid transparent;
   text-decoration: none;
-  color: white;
+  color: var(--white);
   display: block;
   border-radius: 5px;
   padding: 15px;
   gap: 2px;
 }
+
 .sidebar a:hover {
-  border: 2px solid rgba(255, 255, 245, 0.8);
-  background-color: rgba(255, 255, 225, 0.2);
+  border: 2px solid var(--sidebar-a-hover-border);
+  background-color: var(--sidebar-a-hover-bg);
 }
 .sidebar h2 {
-  color: white;
+  color: var(--white);
   /* align-items: center; */
 }
 .sidebar button {
@@ -225,6 +278,29 @@ footer {
   left: 0;
 }
 
+#theme-change {
+  height: 50px;
+  width: 100%;
+  border: 2px solid transparent;
+  background-color: transparent;
+  border-radius: 5px;
+  /* color: var(--white); */
+  cursor: pointer;
+}
+#theme-change:hover {
+  border: 2px solid var(--sidebar-a-hover-border);
+  background-color: var(--accordion-item-bg-color);
+}
+
+#theme-change i:last-child {
+  display: none;
+}
+.lightmode #theme-change i:first-child {
+  display: none;
+}
+.lightmode #theme-change i:last-child {
+  display: block;
+}
 @media (max-width: 900px) {
   .name {
     font-size: clamp(1rem, 4vw, 1.5rem);
@@ -235,6 +311,10 @@ footer {
     padding: 0px 10px;
     gap: 10px;
   }
+  .sidebar a {
+    padding: 10px;
+    gap: 1px;
+  }
   .sidebar {
     width: 200px;
     left: -200px;
@@ -244,7 +324,6 @@ footer {
   }
   .btn-x {
     margin: 20px 20px;
-    
   }
   .nav-left {
     width: 100%;
@@ -312,7 +391,11 @@ footer {
     width: 150px;
     left: -150px;
   }
- .navbar h2 {
+  .sidebar a {
+    padding: 10px;
+    gap: 1px;
+  }
+  .navbar h2 {
     margin-left: 20%;
   }
   .btn-x {
@@ -381,6 +464,10 @@ footer {
   .sidebar {
     width: 250px;
     left: -250px;
+  }
+  .sidebar a {
+    padding: 15px;
+    gap: 1.5px;
   }
 
   .right-content {
