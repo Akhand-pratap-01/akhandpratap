@@ -250,9 +250,14 @@ footer {
   border-radius: 5px;
   border: 2px solid transparent;
   background: var(--menu-btn);
+  box-shadow: inset 10px 10px 20px rgba(255, 255, 245, 0.1),
+             inset -10px -10px 20px rgba(255, 255, 245, 0.8);
+  animation: 0.8s ease-in;
 }
 .btn-x:hover {
   border: 2px solid var(--menu-btn-hover);
+  box-shadow: 5px 5px 8px rgba(38, 1, 70, 0.5);
+  transform: translateY(-5px);
 }
 .navbar h2 {
   margin-left: 40%;
