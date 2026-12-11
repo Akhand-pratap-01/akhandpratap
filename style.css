@@ -72,6 +72,7 @@ body {
   margin: 0;
   font-size: 1.2rem;
   padding: 8px 12px;
+  
 }
 
 .navbar {
@@ -232,9 +233,14 @@ footer {
   border-radius: 5px;
   border: 2px solid transparent;
   background: var(--menu-btn);
+  box-shadow: inset 10px 10px 20px rgba(255, 255, 245, 0.1),
+             inset -10px -10px 20px rgba(255, 255, 245, 0.8);
+  animation: 0.8s ease-in;
 }
 .menu-btn:hover {
   border: 2px solid var(--menu-btn-hover);
+  box-shadow: 5px 5px 8px rgba(38, 1, 70, 0.5);
+  transform: translateY(-5px);
 }
 .btn-x {
   margin: 30px 30px;
