@@ -26,6 +26,10 @@
   --sidebar-a-hover-border: rgba(255, 255, 245, 0.8);
   --sidebar-a-hover-bg: rgba(255, 255, 225, 0.2);
   --black: white;
+  --shadow-sidebar: rgba(255, 255, 245, 0.1);
+  --hover-shadow: rgba(230, 227, 233, 0.522);
+  --shadow-sidebar2: rgba(255, 255, 245, 0.8);
+
 }
 .lightmode {
   --navbodycolor: rgb(240, 232, 250);
@@ -50,6 +54,10 @@
   --sidebar-a-hover-border: rgba(145, 45, 190, 0.4);
   --sidebar-a-hover-bg: rgba(145, 45, 190, 0.12);
   --black: rgb(8, 6, 6);
+  --shadow-sidebar: rgba(255, 255, 245, 0.1);
+  --shadow-sidebar2: rgba(255, 255, 245, 0.8);
+  --hover-shadow: rgba(38, 1, 70, 0.5);
+
 }
 
 body {
@@ -233,13 +241,13 @@ footer {
   border-radius: 5px;
   border: 2px solid transparent;
   background: var(--menu-btn);
-  box-shadow: inset 10px 10px 20px rgba(255, 255, 245, 0.1),
-             inset -10px -10px 20px rgba(255, 255, 245, 0.8);
+  box-shadow: inset 10px 10px 20px var(--shadow-sidebar),
+             inset -10px -10px 20px var(--shadow-sidebar2);
   animation: 0.8s ease-in;
 }
 .menu-btn:hover {
   border: 2px solid var(--menu-btn-hover);
-  box-shadow: 5px 5px 8px rgba(38, 1, 70, 0.5);
+  box-shadow: 5px 5px 8px var(--hover-shadow);
   transform: translateY(-5px);
 }
 .btn-x {
